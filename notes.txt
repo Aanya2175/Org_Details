@@ -1,0 +1,8 @@
+I am learning more about GitHub commands
+git add .
+git commit -m ""
+git push 
+git remote -v
+git push -u origin master
+git log
+git status
